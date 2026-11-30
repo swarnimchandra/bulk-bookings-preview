@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bulk Bookings on District | Group, Corporate &amp; Community Tickets</title>
+  <meta name="description" content="District makes event bulk bookings easier for friends, colleagues, students, communities and brands." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Inter:wght@600;700&family=Big+Shoulders+Display:wght@900&family=Epilogue:wght@600&display=swap" rel="stylesheet" />
+  <!-- Brand layer shared with the Publisher page: tokens, background, nav, hero
+       type, .btn-primary and [data-reveal]. Everything page-specific is in bulk.css. -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="bulk.css?v=95" />
+</head>
+<body class="bk-page">
+  <nav class="nav" aria-label="Main">
+    <a class="nav__logo bk-logo" href="#top" aria-label="District">
+      <img src="district-logo.svg" width="75" height="20" alt="" />
+    </a>
+    <ul class="nav__links">
+      <li><a href="#benefits">Why bulk book</a></li>
+      <li><a href="#groups">Who it’s for</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav__cta" href="#contact" hidden>Get started</a>
+    <img class="nav__glow" src="nav-glow.svg" width="1712" height="207.83" alt="" aria-hidden="true" />
+  </nav>
+
+  <!-- 1. Hero: the headline asks a question, the picker answers it -->
+  <section class="hero bulk-hero" id="top" tabindex="-1" aria-labelledby="hero-title">
+    <div class="hero__inner">
+      <div class="hero__copy bulk-hero__copy">
+        <h1 id="hero-title" class="hero__title bulk-hero__title">How many people<br />are we talking?<br /><span class="bulk-hero__accent">Let’s make it happen!</span></h1>
+        <p class="bulk-hero__lede">Friends, colleagues, communities or brands - get everyone in. District makes bulk bookings easy, so you spend less time sorting tickets and more time touching grass.</p>
+        <a class="btn-primary" href="#contact">Get started<img src="chevron-right.svg" width="24" height="24" alt="" /></a>
+      </div>
+
+      <div class="bk-picker" role="group" aria-labelledby="picker-label">
+        <p class="bk-picker__label" id="picker-label">Pick your group size</p>
+        <p class="bk-picker__count" aria-live="polite"><span class="bk-picker__num" data-count>50</span><span class="bk-picker__unit">people</span></p>
+        <div class="bk-picker__sizes">
+          <button type="button" class="bk-size" data-size="10" aria-pressed="false">10</button>
+          <button type="button" class="bk-size" data-size="25" aria-pressed="false">25</button>
+          <button type="button" class="bk-size is-selected" data-size="50" aria-pressed="true">50</button>
+          <button type="button" class="bk-size" data-size="100" aria-pressed="false">100</button>
+          <button type="button" class="bk-size" data-size="500" aria-pressed="false">500+</button>
+        </div>
+        <p class="bk-picker__quip" aria-live="polite" data-quip></p>
+        <a class="bk-picker__cta" href="#contact" data-plan-link>
+          <span>Plan for <span data-plan-label>50 people</span></span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="m9 6 6 6-6 6" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category strip: fixed label + scrolling categories (pauses on hover).
+       The glow above ends on it. -->
+  <div class="bk-marquee" role="region" aria-label="Event categories">
+    <p class="bk-marquee__label">Bulk book for</p>
+    <div class="bk-marquee__viewport">
+      <p class="bk-sr">Music, Comedy, Nightlife, Sports, Celebrations, Food &amp; Drinks, Workshops, Fests &amp; Fairs, Social Mixers, Exhibitions, Screenings, Adventure, Kids, Health and wellness, Pets, and Games &amp; Quizzes.</p>
+      <div class="bk-marquee__track" aria-hidden="true">
+        <ul><li>Music</li><li class="bk-marquee__star">✦</li><li>Comedy</li><li class="bk-marquee__star">✦</li><li>Nightlife</li><li class="bk-marquee__star">✦</li><li>Sports</li><li class="bk-marquee__star">✦</li><li>Celebrations</li><li class="bk-marquee__star">✦</li><li>Food &amp; Drinks</li><li class="bk-marquee__star">✦</li><li>Workshops</li><li class="bk-marquee__star">✦</li><li>Fests &amp; Fairs</li><li class="bk-marquee__star">✦</li><li>Social Mixers</li><li class="bk-marquee__star">✦</li><li>Exhibitions</li><li class="bk-marquee__star">✦</li><li>Screenings</li><li class="bk-marquee__star">✦</li><li>Adventure</li><li class="bk-marquee__star">✦</li><li>Kids</li><li class="bk-marquee__star">✦</li><li>Health and wellness</li><li class="bk-marquee__star">✦</li><li>Pets</li><li class="bk-marquee__star">✦</li><li>Games &amp; Quizzes</li><li class="bk-marquee__star">✦</li></ul><ul><li>Music</li><li class="bk-marquee__star">✦</li><li>Comedy</li><li class="bk-marquee__star">✦</li><li>Nightlife</li><li class="bk-marquee__star">✦</li><li>Sports</li><li class="bk-marquee__star">✦</li><li>Celebrations</li><li class="bk-marquee__star">✦</li><li>Food &amp; Drinks</li><li class="bk-marquee__star">✦</li><li>Workshops</li><li class="bk-marquee__star">✦</li><li>Fests &amp; Fairs</li><li class="bk-marquee__star">✦</li><li>Social Mixers</li><li class="bk-marquee__star">✦</li><li>Exhibitions</li><li class="bk-marquee__star">✦</li><li>Screenings</li><li class="bk-marquee__star">✦</li><li>Adventure</li><li class="bk-marquee__star">✦</li><li>Kids</li><li class="bk-marquee__star">✦</li><li>Health and wellness</li><li class="bk-marquee__star">✦</li><li>Pets</li><li class="bk-marquee__star">✦</li><li>Games &amp; Quizzes</li><li class="bk-marquee__star">✦</li></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Benefits: bento grid. Each benefit is one idea, so all five sit in
+       roughly one screen instead of a long scroll-driven sequence. -->
+  <section class="bk-section bk-benefits" id="benefits" tabindex="-1" aria-labelledby="benefits-title">
+    <header class="bk-header">
+      <h2 id="benefits-title" class="bk-header__title" data-reveal>Finally got everyone’s<br />calendars synced?</h2>
+      <p class="bk-header__subtitle" data-reveal style="--reveal-delay: 80ms">That’s the hard part. Seats, pricing, invoices and support — we’ll take it from here.</p>
+    </header>
+
+    <ul class="bk-bento">
+      <li class="bk-tile bk-tile--seats" data-reveal>
+        <div class="bk-tile__copy">
+          <h3 class="bk-tile__title">Not just any seats. The good ones.</h3>
+          <p class="bk-tile__text">Book in bulk with group allocations, reserved seats and dedicated inventory where available. Get exclusive tickets and early access to select events.</p>
+        </div>
+        <div class="bk-tile__art" aria-hidden="true">
+          <div class="bk-seat-map">
+            <div class="bk-seat-map__status">
+              <span class="bk-seat-map__star"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.9 6.26L21.5 9l-5 4.62L17.8 20.5 12 17.1 6.2 20.5l1.3-6.88L2.5 9l6.6-.74z"/></svg></span>
+              <strong class="bk-seat-map__status-title">Early access</strong>
+            </div>
+            <div class="bk-stage">Stage</div>
+            <div class="bk-seats">
+              <span class="bk-seat-map__callout">Your group</span>
+              <span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span>
+              <span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span>
+              <span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span>
+              <span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span>
+              <span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--group"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span>
+              <span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span>
+              <span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat"></span><span class="bk-seat bk-seat--taken"></span>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li class="bk-tile bk-tile--vip" data-reveal style="--reveal-delay: 80ms">
+        <div class="bk-tile__copy">
+          <h3 class="bk-tile__title">When the occasion<br />calls for more.</h3>
+          <p class="bk-tile__text">VIP tickets, premium lounges, hospitality packages and table experiences.</p>
+        </div>
+        <div class="bk-tile__art" aria-hidden="true">
+          <ul class="bk-vip-experiences">
+            <li class="bk-vip-experience">
+              <span>VIP tickets</span>
+              <div class="bk-vip-experience__frame">
+                <div class="bk-vip-ticket-fan">
+                  <div class="bk-vip-ticket">
+                    <div class="bk-vip-ticket__face">
+                      <strong>VIP</strong>
+                      <span>Admit one</span>
+                    </div>
+                    <div class="bk-vip-ticket__stub"></div>
+                  </div>
+                  <div class="bk-vip-ticket">
+                    <div class="bk-vip-ticket__face">
+                      <strong>VIP</strong>
+                      <span>Admit one</span>
+                    </div>
+                    <div class="bk-vip-ticket__stub"></div>
+                  </div>
+                  <div class="bk-vip-ticket">
+                    <div class="bk-vip-ticket__face">
+                      <strong>VIP</strong>
+                      <span>Admit one</span>
+                    </div>
+                    <div class="bk-vip-ticket__stub"></div>
+                  </div>
+                </div>
+              </div>
+            </li>
+            <li class="bk-vip-experience">
+              <span>Lounge</span>
+              <div class="bk-vip-experience__frame">
+                <img class="bk-vip-experience__photo bk-vip-experience__photo--lounge" src="bulk-vip-lounge-front.jpg" width="600" height="900" alt="" />
+              </div>
+            </li>
+            <li class="bk-vip-experience">
+              <span>Hospitality</span>
+              <div class="bk-vip-experience__frame">
+                <img class="bk-vip-experience__photo bk-vip-experience__photo--hospitality" src="bulk-vip-hospitality-photo.jpg" width="680" height="1020" alt="" />
+              </div>
+            </li>
+            <li class="bk-vip-experience">
+              <span>Tables</span>
+              <div class="bk-vip-experience__frame">
+                <img class="bk-vip-experience__photo bk-vip-experience__photo--table" src="bulk-vip-table-and-chairs.jpg" width="600" height="750" alt="" />
+              </div>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="bk-tile bk-tile--pricing" data-reveal style="--reveal-delay: 160ms">
+        <div class="bk-tile__copy">
+          <h3 class="bk-tile__title">Customisable options that work for your plans.</h3>
+          <p class="bk-tile__text">Bulk discounts, custom rates &amp; terms for eligible bookings<sup class="bk-tile__note-ref">*</sup>.</p>
+        </div>
+        <div class="bk-tile__art">
+          <div class="bk-plan-calendar">
+            <p class="bk-plan-calendar__request">Can we book three team outings?</p>
+            <div class="bk-plan-calendar__sheet">
+              <p>February 2027</p>
+              <div class="bk-plan-calendar__week" role="img" aria-label="Selected dates: February 1, 2 and 3">
+                <small>M</small><small>T</small><small>W</small><small>T</small><small>F</small><small>S</small><small>S</small>
+                <b>1</b><b>2</b><b>3</b><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+                <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span><span>21</span>
+                <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+              </div>
+            </div>
+            <div class="bk-series-proposal">
+              <small>Sample</small>
+              <strong>₹850 <span>per ticket</span></strong>
+              <div class="bk-series-proposal__track" aria-hidden="true"></div>
+              <div class="bk-series-proposal__scale">
+                <span>Standard rate<br>₹1,000</span>
+                <b>Group rate<br>₹850</b>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="bk-tile__note">* Where applicable.</p>
+      </li>
+
+      <li class="bk-tile bk-tile--invoice" data-reveal>
+        <div class="bk-tile__copy">
+          <h3 class="bk-tile__title">The boring bits,<br />made easier.</h3>
+          <p class="bk-tile__text">Multiple payment options, one bill &amp; GST-compliant invoices<sup class="bk-tile__note-ref">*</sup>.</p>
+        </div>
+        <div class="bk-tile__art" aria-hidden="true">
+          <div class="bk-invoice">
+            <div class="bk-invoice__head"><strong>Tax invoice</strong><small>Sample</small></div>
+            <table>
+              <thead><tr><th>Description</th><th>Amount</th></tr></thead>
+              <tbody>
+                <tr><td>20 x Concert tickets</td><td>₹20,000</td></tr>
+                <tr><td>10 x Lounge access</td><td>₹5,000</td></tr>
+                <tr><td>5 x Festival passes</td><td>₹7,500</td></tr>
+              </tbody>
+            </table>
+            <div class="bk-invoice__total"><span>Total incl. GST</span><strong>₹32,500</strong></div>
+          </div>
+          <p class="bk-pay__label">Payment methods</p>
+          <ul class="bk-pay">
+            <li>UPI</li><li>Cards</li><li>Net banking</li><li>Bank transfer</li>
+          </ul>
+        </div>
+        <p class="bk-tile__note">* Where applicable.</p>
+      </li>
+
+      <li class="bk-tile bk-tile--chat" data-reveal style="--reveal-delay: 80ms">
+        <div class="bk-tile__copy">
+          <h3 class="bk-tile__title">Need something sorted?<br />We’ve a person for that.</h3>
+          <p class="bk-tile__text">Dedicated help from enquiry to booking &amp; last-minute support<sup class="bk-tile__note-ref">*</sup>, paper tickets or on-site help.</p>
+        </div>
+        <div class="bk-tile__art" aria-hidden="true">
+          <div class="bk-chat">
+            <div class="bk-chat__head">
+              <span class="bk-chat__avatar"><img src="bulk-account-manager.png" width="76" height="76" alt="" /></span>
+              <div class="bk-chat__who">
+                <p class="bk-chat__name">Abhishek</p>
+                <p class="bk-chat__role">Support Representative</p>
+              </div>
+            </div>
+            <blockquote class="bk-chat__quote">I’ll check if we can add 12 more tickets and keep your group together.</blockquote>
+          </div>
+        </div>
+        <p class="bk-tile__note">* Subject to availability.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- 3. Who it's for: accordion of audience rows. One open at a time; the
+       open row shows a wide image, its description and who it suits.
+       Rows are grouped: going out together (1–3) vs working with District (4–5). -->
+  <section class="bk-section bk-groups" id="groups" tabindex="-1" aria-labelledby="groups-title">
+    <header class="bk-header">
+      <h2 id="groups-title" class="bk-header__title" data-reveal>For every kind of group,<br />and every reason to go out.</h2>
+    </header>
+
+    <div class="bk-acc" data-reveal style="--reveal-delay: 120ms">
+      <ul class="bk-acc__list">
+        <li class="bk-acc__item bk-acc__item--friends is-open">
+          <div class="bk-acc__head">
+            <h3 class="bk-acc__heading">
+              <button type="button" class="bk-acc__toggle" id="acc-friends-btn" aria-expanded="true" aria-controls="acc-friends">
+                <span class="bk-acc__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></svg></span>
+                <span class="bk-acc__label"><strong>Group bookings &amp; celebrations</strong><span class="bk-acc__sub">For the big plans with your people</span></span>
+                <span class="bk-acc__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+          </div>
+          <div class="bk-acc__panel" id="acc-friends" role="region" aria-labelledby="acc-friends-btn">
+            <div class="bk-acc__inner">
+              <div class="bk-scene" aria-hidden="true"></div>
+              <div class="bk-acc__meta">
+                <p class="bk-acc__text">Birthdays, reunions, big nights out or just an excuse to get everyone together. Make group outings easier with bulk ticket bookings and group allocations.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="bk-acc__item bk-acc__item--teams">
+          <div class="bk-acc__head">
+            <h3 class="bk-acc__heading">
+              <button type="button" class="bk-acc__toggle" id="acc-teams-btn" aria-expanded="false" aria-controls="acc-teams">
+                <span class="bk-acc__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
+                <span class="bk-acc__label"><strong>Corporate events &amp; experiences</strong><span class="bk-acc__sub">Give your team something to look forward to</span></span>
+                <span class="bk-acc__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+          </div>
+          <div class="bk-acc__panel" id="acc-teams" role="region" aria-labelledby="acc-teams-btn" inert>
+            <div class="bk-acc__inner">
+              <div class="bk-scene" aria-hidden="true"></div>
+              <div class="bk-acc__meta">
+                <p class="bk-acc__text">From team offsites and office celebrations to client entertainment and employee rewards, bring your people together with access to exclusive experiences.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="bk-acc__item bk-acc__item--communities">
+          <div class="bk-acc__head">
+            <h3 class="bk-acc__heading">
+              <button type="button" class="bk-acc__toggle" id="acc-communities-btn" aria-expanded="false" aria-controls="acc-communities">
+                <span class="bk-acc__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c3 .2 5.5 2.3 5.5 5.8"/></svg></span>
+                <span class="bk-acc__label"><strong>Clubs, communities</strong><span class="bk-acc__sub">For communities that like to do things together</span></span>
+                <span class="bk-acc__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+          </div>
+          <div class="bk-acc__panel" id="acc-communities" role="region" aria-labelledby="acc-communities-btn" inert>
+            <div class="bk-acc__inner">
+              <div class="bk-scene" aria-hidden="true"></div>
+              <div class="bk-acc__meta">
+                <p class="bk-acc__text">For clubs, interest groups, fan communities and larger collectives looking to get together and experience more - from concerts and festivals to sports, dining and everything in between.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="bk-acc__item bk-acc__item--partners">
+          <div class="bk-acc__head">
+            <h3 class="bk-acc__heading">
+              <button type="button" class="bk-acc__toggle" id="acc-partners-btn" aria-expanded="false" aria-controls="acc-partners">
+                <span class="bk-acc__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 1.8 3-.2.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3-.2L12 22l-2.4-1.8-3 .2-.9-2.9L3.3 15.7l1-2.8-1-2.8 2.4-1.8.9-2.9 3 .2z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+                <span class="bk-acc__label"><strong>Become an Official District partner</strong><span class="bk-acc__sub">Already have a crowd? Let’s get them going out</span></span>
+                <span class="bk-acc__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+          </div>
+          <div class="bk-acc__panel" id="acc-partners" role="region" aria-labelledby="acc-partners-btn" inert>
+            <div class="bk-acc__inner">
+              <div class="bk-scene" aria-hidden="true"></div>
+              <div class="bk-acc__meta">
+                <p class="bk-acc__text">Whether you’re an event promoter, community builder, creator, affiliate or distribution partner, unlock partner-specific ticketing and inventory opportunities, exclusive commercial arrangements and dedicated support.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="bk-acc__item bk-acc__item--brands">
+          <div class="bk-acc__head">
+            <h3 class="bk-acc__heading">
+              <button type="button" class="bk-acc__toggle" id="acc-brands-btn" aria-expanded="false" aria-controls="acc-brands">
+                <span class="bk-acc__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v8h14v-8M12 8v13M12 8C10 4 6.5 4.5 7.5 7c.5 1 2.5 1 4.5 1zm0 0c2-4 5.5-3.5 4.5-1-.5 1-2.5 1-4.5 1z"/></svg></span>
+                <span class="bk-acc__label"><strong>Brands, rewards &amp; gifting</strong><span class="bk-acc__sub">Give them something to look forward to</span></span>
+                <span class="bk-acc__plus" aria-hidden="true"></span>
+              </button>
+            </h3>
+          </div>
+          <div class="bk-acc__panel" id="acc-brands" role="region" aria-labelledby="acc-brands-btn" inert>
+            <div class="bk-acc__inner">
+              <div class="bk-scene" aria-hidden="true"></div>
+              <div class="bk-acc__meta">
+                <p class="bk-acc__text">From customer rewards and loyalty campaigns to employee gifting and brand partnerships, create experience-led ways to engage, appreciate and delight the people who matter to your brand.</p>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. Contact: one region switch, one email action -->
+  <section class="bk-section bk-contact" id="contact" aria-labelledby="contact-title" tabindex="-1">
+    <div class="bk-cta" data-reveal>
+      <h2 id="contact-title" class="bk-header__title">Get in touch with our<br />Corporate Sales team</h2>
+      <div class="bk-region" role="radiogroup" aria-label="Region">
+        <button type="button" role="radio" class="bk-region__opt" aria-checked="true" data-region="in" data-email="bulkbooking@district.in">India</button>
+        <button type="button" role="radio" class="bk-region__opt" aria-checked="false" data-region="ae" data-email="bulkbookings@district.ae" tabindex="-1">UAE</button>
+      </div>
+      <!-- Figma 7572:10759. No backend yet: on submit this opens an email to the
+           selected region's Corporate Sales inbox (see bulk.js). -->
+      <form class="bk-form" novalidate data-callback-form>
+        <label class="bk-field bk-field--full">
+          <span class="bk-sr">Your name</span>
+          <input class="bk-input" type="text" name="name" placeholder="Your name" autocomplete="name" required />
+        </label>
+        <label class="bk-field">
+          <span class="bk-sr">Email</span>
+          <input class="bk-input" type="email" name="email" placeholder="Email" autocomplete="email" required />
+        </label>
+        <label class="bk-field">
+          <span class="bk-sr">Phone number</span>
+          <input class="bk-input" type="tel" name="phone" placeholder="Phone no." autocomplete="tel" inputmode="tel" required />
+        </label>
+        <label class="bk-field">
+          <span class="bk-sr">Category</span>
+          <select class="bk-input bk-select" name="category" required>
+            <option value="" disabled selected>Category</option>
+            <option>Group bookings &amp; celebrations</option>
+            <option>Corporate events &amp; experiences</option>
+            <option>Clubs, communities</option>
+            <option>Become an Official District partner</option>
+            <option>Brands, rewards &amp; gifting</option>
+          </select>
+        </label>
+        <label class="bk-field">
+          <span class="bk-sr">City</span>
+          <!-- TODO: confirm the city list per region with the business -->
+          <select class="bk-input bk-select" name="city" required data-city-select>
+            <option value="" disabled selected>City</option>
+          </select>
+        </label>
+        <label class="bk-field bk-field--full">
+          <span class="bk-sr">Head count</span>
+          <input class="bk-input" type="number" name="headcount" placeholder="Head count" inputmode="numeric" min="1" step="1" required />
+        </label>
+        <label class="bk-field bk-field--full">
+          <span class="bk-sr">What help do you need?</span>
+          <textarea class="bk-input bk-textarea" name="message" placeholder="What help do you need?" required></textarea>
+        </label>
+        <button class="bk-form__submit" type="submit">Get a call back</button>
+        <p class="bk-form__status" role="status" aria-live="polite" data-form-status></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="bk-footer">
+    <div class="bk-footer__inner">
+      <div class="bk-footer__top">
+        <a class="bk-footer__logo" href="#top" aria-label="District">
+          <img src="district-india-lockup.svg" width="1305" height="793" alt="" />
+        </a>
+        <!-- TODO: add District's real social profile URLs -->
+        <ul class="bk-social" aria-label="District on social media">
+          <li><a href="#" aria-label="WhatsApp"><img src="whatsapp.svg" width="30" height="30" alt="" /></a></li>
+          <li><a href="#" aria-label="Facebook"><img src="facebook.png" width="30" height="30" alt="" /></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="instagram.svg" width="32" height="32" alt="" /></a></li>
+          <li><a href="#" aria-label="YouTube"><img src="youtube.svg" width="30" height="21" alt="" /></a></li>
+          <li><a href="#" aria-label="X"><img src="x.png" width="25" height="26" alt="" /></a></li>
+        </ul>
+      </div>
+      <div class="bk-footer__bottom">
+        <div class="bk-footer__legal">
+          <p>© 2026 District. All rights reserved.</p>
+          <p>By accessing this page, you confirm that you have read, understood, and agreed to our Terms of Service, Cookie Policy, Privacy Policy, and Content Guidelines.</p>
+        </div>
+        <ul class="bk-footer__links">
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="bulk.js?v=9"></script>
+</body>
+</html>
